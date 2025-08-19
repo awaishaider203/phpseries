@@ -9,6 +9,5 @@ $students = [
     ['name' => 'Ayesha', 'age' => 22],
     ['name' => 'Usman', 'age' => 19],
 ];
-
 // Include the view
-require 'home.view.php';
+require 'views/home.view.php';
